@@ -3,7 +3,7 @@ package ut4.lab4;
 import jakarta.persistence.*;
 
 @Entity
-@Table(name = "planetas")
+@Table(name = "planetas") // Vincula la clase con la tabla exacta de la BD
 public class Planeta {
 
     @Id
@@ -14,13 +14,19 @@ public class Planeta {
     @Column(name = "nombre", length = 100, nullable = false, unique = true)
     private String nombre;
     
+    @Column(name = "clima")
+    private String clima;
+    
     @Column(name = "afiliacion", length = 50)
     private String afiliacion = "Neutral";
 
+    //Constructor vacio
     public Planeta() {}
 
-    public Planeta(String nombre, String afiliacion) {
+    //Constructor parametrizado
+    public Planeta(String nombre, String clima, String afiliacion) {
         this.nombre = nombre;
+        this.clima = clima;
         this.afiliacion = afiliacion;
     }
 
@@ -42,6 +48,14 @@ public class Planeta {
         this.nombre = nombre;
     }
 
+    public String getClima() {
+        return clima;
+    }
+
+    public void setClima(String clima) {
+        this.clima = clima;
+    }
+    
     public String getAfiliacion() {
         return afiliacion;
     }
