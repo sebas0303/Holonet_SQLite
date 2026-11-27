@@ -17,5 +17,7 @@
         <!-- Registro de Entidades -->
         <mapping class="ut4.lab4.Planeta"/>
         <mapping class="ut4.lab4.Nave"/>
+        <mapping class="ut4.lab4.CazaLigero"/>
+        <mapping class="ut4.lab4.DestructorEstelar"/>
     </session-factory>
 </hibernate-configuration>
