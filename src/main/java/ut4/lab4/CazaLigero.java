@@ -11,7 +11,7 @@ import jakarta.persistence.*;
  */
 public class CazaLigero extends Nave{
     
-    @Column(name = "potencia_fuego, nullable = false")
+    @Column(name = "potencia_fuego", nullable = false)
     private Integer potenciaFuego;
     
     // === REQUISITO MANDATORIO JPA: Constructor vacío (por defecto) ===
