@@ -1,12 +1,14 @@
 package ut4.lab4;
 /**
  *
- * @author arqui
+ * @author andre
  */
 import org.hibernate.SessionFactory;
 import org.hibernate.cfg.Configuration;
 
 public class HibernateUtil {
+    
+    //Creamos Session Factory
 
     private static final SessionFactory SESSION_FACTORY = buildSessionFactory();
 

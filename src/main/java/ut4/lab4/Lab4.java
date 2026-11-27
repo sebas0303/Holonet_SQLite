@@ -6,7 +6,7 @@ package ut4.lab4;
 
 /**
  *
- * @author arqui
+ * @author andre
  */
 public class Lab4 {
 
