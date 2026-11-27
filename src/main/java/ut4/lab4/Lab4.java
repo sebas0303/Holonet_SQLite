@@ -42,5 +42,18 @@ public class Lab4 {
         } finally {
             HibernateUtil.shutdown();
         }
+        
+        try {
+            int totalImportadas = control.importarFlotaDesdeCSV("refuerzos_borde_exterior.csv");
+            System.out.println("Despliegue masivo completado. Naves importadas: " + totalImportadas);
+
+            System.out.println("\nCazas ligeros desplegados en HoloNet:");
+            List<CazaLigero> cazas = control.obtenerCazasPorPotenciaMinima(0);
+            for (CazaLigero c : cazas) {
+                System.out.println(" -> " + c + " | Origen: " + c.getPlanetaOrigen().getNombre());
+            }
+        } finally {
+            HibernateUtil.shutdown();
+        }
     }
 }
